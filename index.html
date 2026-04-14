@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Greeting</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>🎉 welcome 🎉</h1>
+
+    <input type="text" id="nameInput" placeholder="Enter your name">
+    <button onclick="showGreeting()">click for surprise</button>
+
+    <h2 id="message"></h2>
+
+    <button id="surpriseBtn" onclick="showSurprise()" style="display:none;">
+        🎁 Open Surprise
+    </button>
+
+    <div id="surprise" class="hidden">
+    ❤️ Happy Birthday Daddy ❤️
+    <br><br>
+    <div class="image-container">
+        <img src="img1.jpg" width="200">
+        <img src="img2.jpg" width="200">
+    </div>
+
+    <audio id="bgMusic" src="song.mpeg" preload="auto"></audio>
+    </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+
+<script src="script.js"></script>
+</body>
+</html>
